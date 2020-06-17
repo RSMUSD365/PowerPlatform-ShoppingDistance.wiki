@@ -70,7 +70,7 @@
 ***
 
 ## Define Security Roles and Share with Users
-### 1. Add users to the Security Roles: Shopping Distance Managers/Administrators and Shopping Distance Employees
+### 1. Add Security Roles to the users: Shopping Distance Admin or Shopping Distance Employee
 ### 2. Share the "Shopping Distance Power App" with your employee user accounts
 
 ***

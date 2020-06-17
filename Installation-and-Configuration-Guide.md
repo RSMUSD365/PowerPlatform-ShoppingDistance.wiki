@@ -43,7 +43,7 @@
 
 ## Load Data into the System
 ### 1. Load sample data or setup your own master data
-* 	The sample release will include Sample-Store.xlsx, Sample-TimeslotTemplate.xlsx, and Sample-TimeslotTemplateDetails.xlsx
+* 	The sample release will include (Timeslot Template Github.xls, Timeslot Template Details Github.xls, and Time Zone Github.xls)
 ### 2. Configure the Timeslot Templates to fit your needs
 * 	Select Timeslot Template from the site map on the left
 * 	Select New

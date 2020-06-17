@@ -57,14 +57,10 @@
 * 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
 * 	Confirm mappings, and select Continue.
 * 	[Timeslot Template Details](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Timeslot%20Template%20Details%20Github.xlsx)
-### 4. Configure the Time Zones to fit your needs
-* 	Select Time Zones from the site map on the left 
-* 	Select the Dropdown associated with Export to Excel and select Static Worksheet
-* 	Enter Time Zones details into the excel sheet and modify as needed 
-* 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
-* 	Confirm mappings, and select Continue.
-* 	[Time Zones](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Time%20Zone%20Github.xlsx)
-### 5. Configure the Time Zones to fit your needs
+### 4. Configure the Time Zones
+* 	Import [Time Zones](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Time%20Zone%20Github.xlsx) excel file 
+* 	Do not modify these records
+### 5. Configure the Stores to fit your needs
 * 	Select Store from the site map on the left
 * 	Select New
 * 	Enter in General information of the Store
@@ -81,8 +77,7 @@
 
 ## Configure Flows and Business Processes
 ### 1. Confirm Configuration
-* 	Load all sample data prior to running flows: Timeslot Templates, Timeslot Template Details, Time Zones
-* 	Confirm stores are configured properly.
+* 	Load all sample data and configure to your needs prior to running flows: Timeslot Templates, Timeslot Template Details, Time Zone
 ### 2. Run the flow: One Time - Create Timeslots for Initial 14 Days
 * 	Turn on the flow                                                        
 ![turn on flow](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_4.png)
@@ -122,7 +117,7 @@
 # Solution Transfer
 ### 1. Provision the portal
 * 	From existing environments make.powerapps.com home screen, under make your own app, select template “portal from blank”. Update all necessary fields
-![provision portal](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/portal1.png)
+![Provison](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/provision%20portal.png)!
 * 	Wait for portal to finish provisioning, this can take some time
 ### 2. Deactivate existing records
 * 	Open Portal Management App

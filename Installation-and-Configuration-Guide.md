@@ -1,4 +1,4 @@
-# **Required Licences**
+# Required Licences
 
 * Microsoft Power Apps 
 * Microsoft Power BI 
@@ -7,7 +7,7 @@
 * Encodian “Create QR Code” power automate connector
 
 
-###  **Installation and Configuration Instructions**
+# Installation and Configuration Instructions
 
 **1. Download the latest Retail Cleaning release package from GitHub.**
 

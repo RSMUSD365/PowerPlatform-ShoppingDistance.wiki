@@ -24,6 +24,33 @@
 2. Set up the timeslot templates to create reservation durations. (Model-Driven App)
    * 	Use the ‘+ New’ button to create a new Store record. 
    * 	Set the duration of the timeslot template, use this duration as the Name. Update Owner.
+3. Set up Time Zones. (Model-Driven App)
+4. In the top ribbon, Import from Excel button, Import 4 US time zones using excel sheet provided (Do not modify).Set up the timeslots template details by importing excel data worksheets. (Model-Driven App)
+   * 	Navigate to timeslot template details view. 
+   * 	In the top ribbon, Import from Excel
+   * 	Import preconfigured timeslot template details worksheet for all each slots templates (15 min, 30 min, 45 min, 60 min). More can be added manually.
+5. Set up the PowerApp for assessment collection. (Canvas App)
+   *    Use the drop down in the ‘Store’ field to select the store where all Assessment records created will be mapped to. Note the ‘Capacity’ is defaulted depending on store selected.	
+### Reservations (Portal)
+1. Register / Sign in
+   * 	On log in page select register (if not done already) and enter in email address
+   * 	Create user name, password and confirm password
+   * 	Enter in First and Last name as well as any additional contact information
+2. Making a reservation
+   * 	Select the store location and any date within the next 2 weeks.
+   * 	Search for available time slot and choose one that is not at capacity
+   * 	Select make reservation 
+3. Reservation Confirmation criteria
+   * 	“Are you or anyone in your party experiencing COVID-19 symptoms?” 
+      * **Answer: No**
+   * 	“Do you or anyone in your party have a temperature greater than 100 degrees?”	
+      * **Answer: No**
+   * 	“Have you or anyone in your party been exposed to COVID-19 in the last 14 days?”		
+      * **Answer: No**
+   * 	“Do you attest this is an accurate representation of symptoms and exposure details?”	
+      * **Answer: Yes**
+
+
 
 
 

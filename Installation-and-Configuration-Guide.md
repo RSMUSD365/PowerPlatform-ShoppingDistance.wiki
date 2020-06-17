@@ -6,16 +6,19 @@
 * XRM Toolbox
 * Encodian “Create QR Code” power automate connector
 
-## Installation and Configuration Instructions
+# Installation and Configuration Instructions
 
 ### 1. Download the latest Retail Cleaning release package from GitHub.
 ### 2. Install the solution into your environment.
 ### 3. Configure connections for flow.
 * 	Edit the “Reservation - On Create Update Name and send QR Code Email” 
 * 	Click the Edit button on the Power Automate Screen
-* 	Update connections as needed                                                                                                                                       
+* 	Update connections as needed
+                                                                                                                          
+   ![Pic1](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/pic_1.png)                                                                                       
 * 	Update the Encodian connection seen below
 * 	If you have an API key, update API field on Encodian action. If you do not have an API key, you can sign up for a free 30 day trial here-> https://www.encodian.com/products/encodian-for-microsoft-power-automate/#pdfTrial.
+![Pic2](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_2.png)
 * 	Configure the Common Data Service (current environment) by clicking the + button. The page will navigate away and refresh with the connectors showing as connected.
 * 	Click Continue to complete the setup of the connections and then Save to finish configuring the Flow
 * 	Close the window for the “Reservation - On Create Update Name and send QR Code Email” to return to the Shopping Distance solution screen
@@ -36,6 +39,8 @@
 * 	Click Save on the editor screen to finish configuring the flow
 * 	Close the window for “One Time - Create Timeslots for Initial 14 Days” to return to the Shopping Distance solution screen
 
+***
+
 ## Load Data into the System
 ### 1. Load sample data or setup your own master data
 * 	The sample release will include Sample-Store.xlsx, Sample-TimeslotTemplate.xlsx, and Sample-TimeslotTemplateDetails.xlsx
@@ -45,6 +50,77 @@
 * 	Enter in General information of the Timeslot Template
 * 	Save and Close
 
+### 3. Configure the Timeslot Template Details to fit your needs
+* 	Select Timeslot Template Details from the site map on the left 
+* 	Select the Dropdown associated with Export to Excel and select Static Worksheet
+* 	Enter Timeslot Template Details into the excel sheet and modify as needed
+* 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
+* 	Confirm mappings, and select Continue.
 
+### 4. Configure the Time Zones to fit your needs
+* 	Select Time Zones from the site map on the left 
+* 	Select the Dropdown associated with Export to Excel and select Static Worksheet
+* 	Enter Time Zones details into the excel sheet and modify as needed 
+* 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
+* 	Confirm mappings, and select Continue.
 
+### 5. Configure the Time Zones to fit your needs
+* 	Select Store from the site map on the left
+* 	Select New
+* 	Enter in General information of the Store
+![Pic3](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_3.png)
+* 	Save and Close
 
+***
+
+## Define Security Roles and Share with Users
+### 1. Add users to the Security Roles: Shopping Distance Managers/Administrators and Shopping Distance Employees
+### 2. Share the Canvas App with your employee user accounts
+
+***
+
+## Configure Flows and Business Processes
+### 1. confirm Configuration
+* 	Load all sample data prior to running flows: Timeslot Templates, Timeslot Template Details, Time Zones
+* 	Confirm stores are configured properly.
+### 2. Run the flow: One Time - Create Timeslots for Initial 14 Days
+* 	Turn on the flow                                                        
+![turn on flow](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_4.png)
+* 	Run the flow                                                        
+![run the flow](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_5.png)
+### 3. Run the flow: Reservation - On Create Update Name and send QR Code Email
+* 	Repeat ‘Turn on flow’
+### 4. Run the flow: Reservation - On Create Update Timeslot Reservation Count
+* 	Repeat ‘Turn on flow’
+### 5. Run the flow: Reservation - On Deactivate Update Timeslot Reservation Count
+* 	Repeat ‘Turn on flow’
+### 6. Run the flow: Daily - Create Timeslots for 14 Days from Today
+* 	Repeat ‘Turn on flow’
+
+***
+
+# Solution Transfer
+### 1. Provision the portal
+* 	From existing environments make.powerapps.com home screen, under make your own app, select template “portal from blank”. Update all necessary fields
+![provision portal](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/portal1.png)
+* 	Wait for portal to finish provisioning, this can take some time
+### 2. Deactivate existing records
+* 	Open Portal Management App
+* 	Deactivate all: Web pages, page templates, web templates, content snippets, web link sets (Select All Records)
+![deactivate records](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal2.png)
+### 3. Install the XRM Toolbox (https://www.xrmtoolbox.com/ ) and Set up New Connection
+* 	Navigate to connect and select New Connection                                                             
+![Connection Wizard](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal3.png)
+* 	Connection Wizard, insert the Org URL from Model driven app 
+* 	Click Next and enter User credentials
+* 	Enter the Connection Name 
+### 4. Install portal record mover tool in XRM Toolbox
+* 	Once connected to environment, Search for “Portal Records Mover” ![XRM ToolBox](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal4.jpg)
+* 	If not found, Navigate to Configuration button select Tool Library 
+* 	Search for Portal Records Mover and Install
+### 5. Portal Records Import
+* 	S
+* 	S
+* 	S
+* 	S
+* 	S

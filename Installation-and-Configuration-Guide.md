@@ -44,8 +44,7 @@
 * 	Select New
 * 	Enter in General information of the Timeslot Template
 * 	Save and Close
-
-
+C:\Users\E072258\Desktop\Active Timeslot Templates 6-15-2020 12-14-12 PM.xlsx
 
 
 

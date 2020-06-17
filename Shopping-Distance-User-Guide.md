@@ -42,13 +42,13 @@
    * 	Select make reservation 
 3. Reservation Confirmation criteria
    * 	“Are you or anyone in your party experiencing COVID-19 symptoms?” 
-**>       Answer: No**
+> **Answer: No**
    * 	“Do you or anyone in your party have a temperature greater than 100 degrees?”	
-**>       Answer: No**
+> **Answer: No**
    * 	“Have you or anyone in your party been exposed to COVID-19 in the last 14 days?”		
-**>       Answer: No**
+> **Answer: No**
    * 	“Do you attest this is an accurate representation of symptoms and exposure details?”	
-**>       Answer: Yes**
+> **Answer: Yes**
 
 
 

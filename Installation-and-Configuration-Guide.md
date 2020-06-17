@@ -49,23 +49,21 @@
 * 	Select New
 * 	Enter in General information of the Timeslot Template
 * 	Save and Close
-* 	[Timeslot Template](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Timeslot%20Template.xlsx)
+* 	
 ### 3. Configure the Timeslot Template Details to fit your needs
 * 	Select Timeslot Template Details from the site map on the left 
 * 	Select the Dropdown associated with Export to Excel and select Static Worksheet
 * 	Enter Timeslot Template Details into the excel sheet and modify as needed
 * 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
 * 	Confirm mappings, and select Continue.
-* 	[Timeslot Template Details](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Timeslot%20Template%20Details.xlsx)
-
+* 	
 ### 4. Configure the Time Zones to fit your needs
 * 	Select Time Zones from the site map on the left 
 * 	Select the Dropdown associated with Export to Excel and select Static Worksheet
 * 	Enter Time Zones details into the excel sheet and modify as needed 
 * 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
 * 	Confirm mappings, and select Continue.
-* 	[Time Zones](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Time%20Zone.xlsx)
-
+* 	
 ### 5. Configure the Time Zones to fit your needs
 * 	Select Store from the site map on the left
 * 	Select New
@@ -112,7 +110,7 @@
        ![Save and close](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI4.png)
 * 	Click 'Publish' and select a workspace ![publish](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI5.png)
 * 	Navigate to app.powerbi.com, select the workspace you just published to, and click 'Reports'
-* 	Click the ShoppingDistancePowerBI report to open, then click 'Pin a live Page'
+* 	Click the ShoppingDistancePowerBI report to open, then click 'Pin a live Page'  ![BI final](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI6.png)
 * 	Create or select a dashboard to pin the report to.
 * 	In the workspace, in Datasets, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply.         
        ![Refresh](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI7.png)

@@ -35,3 +35,17 @@
 * 	Click Continue on the Connection Screen
 * 	Click Save on the editor screen to finish configuring the flow
 * 	Close the window for “One Time - Create Timeslots for Initial 14 Days” to return to the Shopping Distance solution screen
+
+## Load Data into the System
+### 1. Load sample data or setup your own master data
+* 	The sample release will include Sample-Store.xlsx, Sample-TimeslotTemplate.xlsx, and Sample-TimeslotTemplateDetails.xlsx
+### 2. Configure the Timeslot Templates to fit your needs
+* 	Select Timeslot Template from the site map on the left
+* 	Select New
+* 	Enter in General information of the Timeslot Template
+* 	Save and Close
+
+
+
+
+

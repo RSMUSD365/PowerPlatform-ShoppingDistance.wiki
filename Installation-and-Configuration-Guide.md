@@ -119,8 +119,27 @@
 * 	If not found, Navigate to Configuration button select Tool Library 
 * 	Search for Portal Records Mover and Install
 ### 5. Portal Records Import
-* 	S
-* 	S
-* 	S
-* 	S
-* 	S
+* 	Get .xml file from GitHub 
+* 	In portal records mover tool, select “Import Records” button from ribbon
+* 	Browse the file, and select Import 
+* 	Leave Web File cleaning as “Yes” then click OK          
+![warning](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal5.png) ![Records import](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal6.png)
+* 	Allow import to finish
+### 6. Clean up web resources
+* 	Open Portal Management App
+* 	Refresh all web pages
+* 	Navigate to the Web Roles under Security
+>     i.	Open the Authenticated Users Record
+>     ii.	Select Related
+>     iii.	Entity Permissions, select Add existing entity permission
+
+![Authenticate Users](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal7.png)
+* 	"Add" existing records - Contact: Reservation, Global: Time Slots, Global: Contacts, Global: Store ![Add records](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal8.png)
+
+### 7. Update header and footer lookups on website custom portal record
+* 	In portal management, open websites “Custom Portal” record
+* 	Update Header and Footer Template lookups    ![Header/footer](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal9.png)
+
+### 8. Navigate to Portal URL and Confirm UI
+* 	There is a refreshing period, this may take some time, before updates are displayed in portal
+* 	Refresh the Portal app manually, if this does not update automatically

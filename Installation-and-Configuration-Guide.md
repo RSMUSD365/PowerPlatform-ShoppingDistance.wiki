@@ -77,12 +77,12 @@
 
 ## Define Security Roles and Share with Users
 ### 1. Add users to the Security Roles: Shopping Distance Managers/Administrators and Shopping Distance Employees
-### 2. Share the Canvas App with your employee user accounts
+### 2. Share the "Shopping Distance Power App" with your employee user accounts
 
 ***
 
 ## Configure Flows and Business Processes
-### 1. confirm Configuration
+### 1. Confirm Configuration
 * 	Load all sample data prior to running flows: Timeslot Templates, Timeslot Template Details, Time Zones
 * 	Confirm stores are configured properly.
 ### 2. Run the flow: One Time - Create Timeslots for Initial 14 Days
@@ -90,15 +90,35 @@
 ![turn on flow](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_4.png)
 * 	Run the flow                                                        
 ![run the flow](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_5.png)
-### 3. Run the flow: Reservation - On Create Update Name and send QR Code Email
-* 	Repeat ‘Turn on flow’
-### 4. Run the flow: Reservation - On Create Update Timeslot Reservation Count
-* 	Repeat ‘Turn on flow’
-### 5. Run the flow: Reservation - On Deactivate Update Timeslot Reservation Count
-* 	Repeat ‘Turn on flow’
-### 6. Run the flow: Daily - Create Timeslots for 14 Days from Today
-* 	Repeat ‘Turn on flow’
+### 3. Turn on flow: Reservation - On Create Update Name and send QR Code Email
 
+### 4. Turn on flow: Reservation - On Create Update Timeslot Reservation Count
+
+### 5. Turn on flow: Reservation - On Deactivate Update Timeslot Reservation Count
+
+### 6. Run the flow: Daily - Create Timeslots for 14 Days from Today
+
+
+***
+## Install PowerBI
+* 	Download the ShoppingDistancePowerBI.pbix file from GitHub
+* 	Double click the file to open in Power BI Desktop, and select 'Transform data' ![BI step1](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI1.png)
+* 	Select the URL query, and paste your environments URL into the Current Value box ![BI step2](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI2.png)
+* 	Select the rsm_Reservation, rsm_Timeslot, and rsm_Store querie and click 'Edit credentials' 
+                                                            
+       ![BI step 3](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI3.png)
+* 	Sign in with your admin credentials, then click 'Close and apply'
+        
+       ![Save and close](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI4.png)
+* 	Click 'Publish' and select a workspace ![publish](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI5.png)
+* 	Navigate to app.powerbi.com, select the workspace you just published to, and click 'Reports'
+* 	Click the ShoppingDistancePowerBI report to open, then click 'Pin a live Page'
+* 	Create or select a dashboard to pin the report to.
+* 	In the workspace, in Datasets, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply.         
+       ![Refresh](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI7.png)
+* 	In the Canvas Power App, Navigate to the Power BI screen. Delete the existing Power BI tile and click Insert > Charts > Power BI tile
+* 	In the Data tab of options panel for the new Power BI tile, select the Workspace, Dashboard, and Tile properties (set in 'Pin a live Page' step)
+* 	Resize the Power BI tile to take up the desired amount of room on the screen
 ***
 
 # Solution Transfer

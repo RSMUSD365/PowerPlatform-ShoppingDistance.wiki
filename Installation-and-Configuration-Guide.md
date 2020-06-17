@@ -8,7 +8,7 @@
 
 # Installation and Configuration Instructions
 
-### 1. Download the latest Retail Cleaning release package from GitHub.
+### 1. Download the latest Shopping Distance release package from GitHub.
 ### 2. Install the solution into your environment.
 ### 3. Configure connections for flow.
 * 	Edit the “Reservation - On Create Update Name and send QR Code Email” 

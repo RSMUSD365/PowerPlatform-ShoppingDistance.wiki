@@ -41,7 +41,7 @@
    * 	Search for available time slot and choose one that is not at capacity
    * 	Select make reservation 
 3. Reservation Confirmation criteria
-   * 	“Are you or anyone in your party experiencing COVID-19 symptoms?” 
+* 	“Are you or anyone in your party experiencing COVID-19 symptoms?” 	
 > **Answer: No**
    * 	“Do you or anyone in your party have a temperature greater than 100 degrees?”	
 > **Answer: No**
@@ -49,6 +49,49 @@
 > **Answer: No**
    * 	“Do you attest this is an accurate representation of symptoms and exposure details?”	
 > **Answer: Yes**
+4. Confirmation email
+   * 	On submission of a assessment where entry is deemed allowed, a confirmation email with reservation number, date and time, store, and QR code will be sent using Power Automate 
+   * 	A link will be sent in the email to navigate the recipient to the portal to make new reservation or cancel existing one  
+5. Reservation Request denied
+   * 	If any questions other than “Do you attest this is an accurate representation of symptoms and exposure details?” are answered **Yes**, ‘Entry’ and ‘Add to Queue’ buttons will be disabled and ‘Turn away’ will be enabled 
+   * 	If “Do you attest this is an accurate representation of symptoms and exposure details?” is answered **No**, Entry’ and ‘Add to Queue’ buttons will be disabled and ‘Turn away’ will be enabled.
+6. Entry denied email
+   * 	On submission of a survey where entry is denied, an email will be sent stating that entry will not be allowed and reservation will not be created.
+   * 	Contact information for Customer Service will be provided. 
+7. My Reservations
+   * 	From this tab a customer will see a list of their reservations with planned arrival times.
+   * 	Here they can cancel any reservations previously made.
+### Canvas App Assessment Intake
+1. Gather general information
+   * 	Fill out First and Last name fields
+   * 	“Are you shopping with children?” If **Yes**: a field will be shown to input the Number of shoppers including children. If **No**, the ‘Live Count’ will be defaulted to 1. This will update the Live Count accordingly.
+2. Entry / Ass to Queue criteria
+* 	“Are you or anyone in your party experiencing COVID-19 symptoms?” 	
+> **Answer: No**
+   * 	“Do you or anyone in your party have a temperature greater than 100 degrees?”	
+> **Answer: No**
+   * 	“Have you or anyone in your party been exposed to COVID-19 in the last 14 days?”		
+> **Answer: No**
+   * 	“Do you attest this is an accurate representation of symptoms and exposure details?”	
+> **Answer: Yes**
+3. Enter
+   * 	Only with the answers above will the ‘Enter’ and ‘Add to Queue’ buttons be enabled
+   * 	If live count is at capacity the enter button will be disabled
+   * 	Enter button: Resets the survey and updates the ‘Live Count’ by 1 + the ‘Number of People’, saves Assessment record, allows customer entry to the store, ‘Entry Time’ and ‘Entry Allowed’ flag is set to True.
+4. Add to queue
+   * 	Add to Queue button: Resets survey and places shopper in queue gallery, saves Assessment record, adds customer to waiting line for entry into the store.
+   * 	In the queue, shoppers first name, last name, # of People, and Reservation time (if they had a reservation) are shown as well as two icons; ‘plus’ and ‘trash can’
+   * 	‘Plus’ icon in Customer Queue: on select, removes shopper from queue gallery, updates live count by ‘# of people’, and updates the Assessment records ‘Entry Time’ and ‘Entry Allowed’ flag is set to True.
+   * 	‘Trash can’ icon: on select, removes shopper from queue gallery. ‘Entry Time’ is not recorded.
+5. Turn away criteria
+   * 	If any questions other than “Do you attest this is an accurate representation of symptoms and exposure details?” are answered **Yes**, ‘Entry’ and ‘Add to Queue’ buttons will be disabled and ‘Turn away’ will be enabled 
+   * 	If “Do you attest this is an accurate representation of symptoms and exposure details?” is answered **No**, Entry’ and ‘Add to Queue’ buttons will be disabled and ‘Turn away’ will be enabled.
+6. Turn away 
+   * 	Turn away button: Resets the survey, does not update live count, and saves Assessment record with the ‘Entry Allowed’ flag set to No. ‘Entry Time’ is not recorded.
+
+
+
+
 
 
 

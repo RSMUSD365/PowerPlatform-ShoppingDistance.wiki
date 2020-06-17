@@ -88,21 +88,20 @@
    * 	If “Do you attest this is an accurate representation of symptoms and exposure details?” is answered **No**, Entry’ and ‘Add to Queue’ buttons will be disabled and ‘Turn away’ will be enabled.
 6. Turn away 
    * 	Turn away button: Resets the survey, does not update live count, and saves Assessment record with the ‘Entry Allowed’ flag set to No. ‘Entry Time’ is not recorded.
+### Reservations (Canvas App)
+1. Scan QR codes
+   * 	Customer presents employee the QR code that was generated for them in their confirmation email.
+   * 	Once QR code is scanned, the survey will auto populate to the responses collected at the time the customer made their reservation, reservation time and number is displayed in top left hand corner.
+   * 	If live count is at capacity the enter button will be disabled
+2. Assessment with reservation added to queue
+   * 	In the scenario where a customer with reservation shows up to the store and there is a queue for entry, their reservation will allow them to skip walk in customers in the waiting line.
+### Data management / analysis (Model-Driven: Admin)
+1. Granular view of data created from portal and power app (Assessment and Reservation records)
+2. Configuration records are created for initial setup (Timeslot Templates, Timeslot Template Details, Time Zones, Stores)
+3. Open the Shopping Distance Dashboard
+   * 	The Active Assessments graph displays the assessments by entry/non-entry at each store. This is be used to track customer’s exposure to COVID 19.
+   * 	The Active Reservations list displays active reservations made by customers. This displays Reservation ID, Contact Name, Date, Arrival Start and Arrival End.
+   * 	The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
 
-
-
-
-
-
-
-
-
-The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
-* 	The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
-* 	The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
-* 	The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
-* 	The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
-* 	The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
-* 	The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
-* 	The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
-* 	The Count of Reservations by Day graph displays the number of reservations made by day at each store. 
+***
+   * 	_Note: The executor of this scenario should understand cases and be able to explain what functionality user can setup and implement with cases_

@@ -148,7 +148,7 @@ _Validation: the user account that was granted access will see the report within
 *  Select the dashboard or add a new dashboard by navigation through Power Apps Solution > New > Dashboard 
 *  Select IFrame
 
-![embed](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/pic_10.png)
+![Last](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/LastBI.png)
 
 *  Open up Power BI web service > Select workspace > Reports > Select Report > File > Embed
 *  Copy the https:// link and paste into the IFrame URL section of the Insert Iframe dialog box

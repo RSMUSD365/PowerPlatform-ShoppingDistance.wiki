@@ -109,10 +109,52 @@
 * 	Create or select a dashboard to pin the report to.
 * 	In the workspace, in Datasets, click the ellipses, and under Scheduled refresh, set “Keep your data up to date” to On, set “Refresh frequency” to Daily, then select Apply.         
        ![Refresh](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/PowerBI7.png)
-* 	In the Canvas Power App, Navigate to the Power BI screen. Delete the existing Power BI tile and click Insert > Charts > Power BI tile
-* 	In the Data tab of options panel for the new Power BI tile, select the Workspace, Dashboard, and Tile properties (set in 'Pin a live Page' step)
-* 	Resize the Power BI tile to take up the desired amount of room on the screen
+## Install the Power BI Dashboard
+* In the online Power BI service, ensure that the dashboard is shared with you
+> i. Login to access this dashboard at https://app.powerbi.com/home
+
+> ii. Select a workspace and view your dashboard
+
+* In the Power Platform admin center, select an environment
+                                                        
+![BIAdmin](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/pic_6.png)
+
+* In Settings > Product > Features > Embedded content set Power BI visualization embedding to On, then select Save
+* In the Model-driven Power App, navigate to Dashboards and select New > Power BI Dashboard
+
+![Dashboard](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_7.png)
+
+*  Select the Workspace and Dashboard
+* Click save
+
+## Share the Power BI Report
+*  In the online Power BI web service, ensure that the dashboard is shared with you
+> i. Login to access this dashboard at https://app.powerbi.com/home
+> ii. Select the report to open it
+*  Select the Share button in the top right of the screen
+
+![Share](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/pic_8.png)
+*  Grant access to the user you would like to share the report with
+* Select the check boxes of which permissions you’d like to user to have 
+
+![Share2](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/pic_9.png)
+
+* Select Share
+
+_Validation: the user account that was granted access will see the report within the correct environment under the "Reports” tab_
+ 
+## Embed the Power BI Report in the Model Driven App Dashboard URL
 ***
+*  Select the dashboard or add a new dashboard by navigation through Power Apps Solution > New > Dashboard 
+*  Select IFrame
+
+![embed](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/pic_10.png)
+
+*  Open up Power BI web service > Select workspace > Reports > Select Report > File > Embed
+*  Copy the https:// link and paste into the IFrame URL section of the Insert Iframe dialog box
+*  Name and Label the IFrame
+*  Select Ok
+*  Save and Close the Dashboard Editor
 
 # Solution Transfer
 ### 1. Provision the portal

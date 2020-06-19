@@ -119,6 +119,12 @@
                                                         
 ![BIAdmin](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/pic_6.png)
 
+* Click into your environment 
+![Environment URL](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Biurlinstall2.png) 
+
+* Copy environment URL, save for PowerBI embedding 
+![URL](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Biurlinstall3.png)
+
 * In Settings > Product > Features > Embedded content set Power BI visualization embedding to On, then select Save
 * In the Model-driven Power App, navigate to Dashboards and select New > Power BI Dashboard
 

@@ -179,7 +179,7 @@ _Validation: the user account that was granted access will see the report within
 ![Provison](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/provision%20portal.png)!
 * 	Wait for portal to finish provisioning, this can take some time
 ### 2. Deactivate existing records
-* 	Open Portal Management App
+* 	Open Portal Management App https://docs.microsoft.com/en-us/powerapps/maker/portals/configure/configure-portal 
 * 	Deactivate all: Web pages, page templates, web templates, content snippets, web link sets (Select All Records)
 ![deactivate records](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal2.png)
 ### 3. Install the XRM Toolbox (https://www.xrmtoolbox.com/ ) and Set up New Connection
@@ -212,7 +212,7 @@ _Validation: the user account that was granted access will see the report within
 
 ### 7. Update header and footer lookups on website custom portal record
 * 	In portal management, open websites “Custom Portal” record
-* 	Update Header and Footer Template lookups    ![Header/footer](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal9.png)
+* 	Update Header and Footer Template lookups to "Header" and "Footer" records    ![Header/footer](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal9.png)
 
 ### 8. Navigate to Portal URL and Confirm UI
 * 	There is a refreshing period, this may take some time, before updates are displayed in portal

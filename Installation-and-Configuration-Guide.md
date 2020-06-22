@@ -184,7 +184,7 @@ https://docs.microsoft.com/en-us/powerapps/maker/portals/configure/configure-por
 * 	Deactivate all: Web pages, page templates, web templates, content snippets, web link sets (Select All Records)
 ![deactivate records](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal2.png)
 ### 3. Install the XRM Toolbox (https://www.xrmtoolbox.com/ ) and Set up New Connection
-* 	Navigate to connect and select New Connection                                                             
+* 	Navigate to connect and select New Connection. If MFA is used click on Multi Factor Authentication connection method and follow the instructions in the "Create a connection using OAuth / MFA" section of this article: https://www.xrmtoolbox.com/documentation/for-users/connecting-to-an-organization/. Otherwise you can use the Connection Wizard connection method.                                                             
 ![Connection Wizard](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal3.png)
 * 	Connection Wizard, insert the Org URL from Model driven app 
 * 	Click Next and enter User credentials

@@ -43,6 +43,7 @@
 
 ## Load Data into the System
 * Any sample data taken from GitHub download as **Zip file**
+
 ### 1. Load sample data or setup your own master data
 * 	The sample release will include (Timeslot Template Github.xls, Timeslot Template Details Github.xls, and Time Zone Github.xls)
 ### 2. Configure the Timeslot Templates to fit your needs

@@ -50,7 +50,6 @@
 ![Timeslot Template Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Load%20Data%20into%20System%20with%20New.png)
 * 	Enter in General information of the Timeslot Template
 * 	Save and Close
-* 	[Timeslot Template](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Timeslot%20Template%20Github.xlsx)
 ### 3. Configure the Timeslot Template Details to fit your needs
 * 	Select Timeslot Template Details from the site map on the left 
 * 	Select the Dropdown associated with Export to Excel and select Static Worksheet

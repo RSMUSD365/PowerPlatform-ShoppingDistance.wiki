@@ -80,7 +80,9 @@
 
 ## Define Security Roles and Share with Users
 ### 1. Add Security Roles to the users: Shopping Distance Admin or Shopping Distance Employee
+https://docs.microsoft.com/en-us/dynamics365/marketing/admin-users-licenses-roles 
 ### 2. Share the "Shopping Distance Power App" with your employee user accounts
+https://docs.microsoft.com/en-us/powerapps/maker/canvas-apps/share-app
 
 ***
 

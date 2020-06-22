@@ -42,6 +42,7 @@
 ***
 
 ## Load Data into the System
+* Any sample data taken from GitHub download as **Zip file**
 ### 1. Load sample data or setup your own master data
 * 	The sample release will include (Timeslot Template Github.xls, Timeslot Template Details Github.xls, and Time Zone Github.xls)
 ### 2. Configure the Timeslot Templates to fit your needs
@@ -53,11 +54,10 @@
 ### 3. Configure the Timeslot Template Details to fit your needs
 * 	Select Timeslot Template Details from the site map on the left 
 * 	Select the Dropdown associated with Export to Excel and select Static Worksheet
-![Timeslot Template Details Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Timeslot%20Template%20Details%20Load%20Data.png)
 * 	Enter Timeslot Template Details into the excel sheet and modify as needed
 * 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
 * 	Confirm mappings, and select Continue.
-* 	[Timeslot Template Details](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Timeslot%20Template%20Details%20Github.csv)
+* 	![Timeslot Template Details Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Timeslot%20Template%20Details%20Load%20Data.png)
 ### 4. Configure the Time Zones
 * 	Select Time Zone from the site map on the left 
 * 	Select the Dropdown associated with Export to Excel and select Static Worksheet

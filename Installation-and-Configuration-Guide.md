@@ -179,7 +179,8 @@ _Validation: the user account that was granted access will see the report within
 ![Provison](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/provision%20portal.png)!
 * 	Wait for portal to finish provisioning, this can take some time
 ### 2. Deactivate existing records
-* 	Open Portal Management App https://docs.microsoft.com/en-us/powerapps/maker/portals/configure/configure-portal 
+* 	Open Portal Management App
+https://docs.microsoft.com/en-us/powerapps/maker/portals/configure/configure-portal 
 * 	Deactivate all: Web pages, page templates, web templates, content snippets, web link sets (Select All Records)
 ![deactivate records](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Portal2.png)
 ### 3. Install the XRM Toolbox (https://www.xrmtoolbox.com/ ) and Set up New Connection

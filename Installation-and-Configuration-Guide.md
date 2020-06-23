@@ -11,15 +11,22 @@
 ### 1. Download the latest Shopping Distance release package from GitHub.
 ### 2. Install the solution into your environment.
 ### 3. Configure connections for flow.
+* 	Search for make.powerapps.com in a web browser
+* 	Click Solutions
+* 	Click the Shopping Distance solution
+* 	Update connections as needed
+* 	Update connections as needed
 * 	Edit the “Reservation - On Create Update Name and send QR Code Email” 
 * 	Click the Edit button on the Power Automate Screen
 * 	Update connections as needed
-                                                                                                                          
-   ![Pic1](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/pic_1.png)                                                                                       
+* 	Click the + button on the Power Apps Notification Connection
+* 	For the Connection Name enter: Shopping Distance App. 
+* 	For the Target application, enter the App ID we copied earlier and click Create.
+* 	Configure the Common Data Service (current environment) by clicking the + button. The page will navigate away and refresh with the connectors showing as connected.                                                                                                                                                                                                          
 * 	Update the Encodian connection seen below
 * 	If you have an API key, update API field on Encodian action. If you do not have an API key, you can sign up for a free 30 day trial here-> https://www.encodian.com/products/encodian-for-microsoft-power-automate/#pdfTrial.
 ![Pic2](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_2.png)
-* 	Configure the Common Data Service (current environment) by clicking the + button. The page will navigate away and refresh with the connectors showing as connected.
+
 * 	Click Continue to complete the setup of the connections and then Save to finish configuring the Flow
 * 	Close the window for the “Reservation - On Create Update Name and send QR Code Email” to return to the Shopping Distance solution screen
 * 	Edit the “Reservation - On Deactivate Update Timeslot Reservation Count” flow and verify the connections are setup for Common Data Services (Current Environment).

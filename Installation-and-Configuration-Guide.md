@@ -13,10 +13,11 @@
 ### 3. Configure connections for flow.
 * 	Edit the “Reservation - On Create Update Name and send QR Code Email” 
 * 	Click the Edit button on the Power Automate Screen
-* 	Update connections as needed
 * 	Click the + button on the Power Apps Notification Connection
-* 	Configure the Common Data Service (current environment) by clicking the + button. The page will navigate away and refresh with the connectors showing as connected.                                                                                                                                                                                                          
+![Flow connection](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Flow%20connection%20screenshot.png)
 * 	Update the Encodian connection seen below
+![Encodian connection](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Encodian%20Screenshot.png)
+* 	Configure the Common Data Service (current environment) by clicking the + button. The page will navigate away and refresh with the connectors showing as connected.                                                                                                                                                                                                          
 * 	If you have an API key, update API field on Encodian action. If you do not have an API key, you can sign up for a free 30 day trial here-> https://www.encodian.com/products/encodian-for-microsoft-power-automate/#pdfTrial.
 ![Pic2](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Pic_2.png)
 

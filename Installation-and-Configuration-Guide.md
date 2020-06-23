@@ -8,20 +8,13 @@
 
 # Installation and Configuration Instructions
 
-### 1. Download the latest Shopping Distance release package from GitHub.
+### 1. Download the latest Shopping Distance release package from GitHub [here](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/PortalRetailDistance_1_0_0_8.zip).
 ### 2. Install the solution into your environment.
 ### 3. Configure connections for flow.
-* 	Search for make.powerapps.com in a web browser
-* 	Click Solutions
-* 	Click the Shopping Distance solution
-* 	Update connections as needed
-* 	Update connections as needed
 * 	Edit the “Reservation - On Create Update Name and send QR Code Email” 
 * 	Click the Edit button on the Power Automate Screen
 * 	Update connections as needed
 * 	Click the + button on the Power Apps Notification Connection
-* 	For the Connection Name enter: Shopping Distance App. 
-* 	For the Target application, enter the App ID we copied earlier and click Create.
 * 	Configure the Common Data Service (current environment) by clicking the + button. The page will navigate away and refresh with the connectors showing as connected.                                                                                                                                                                                                          
 * 	Update the Encodian connection seen below
 * 	If you have an API key, update API field on Encodian action. If you do not have an API key, you can sign up for a free 30 day trial here-> https://www.encodian.com/products/encodian-for-microsoft-power-automate/#pdfTrial.
@@ -34,15 +27,15 @@
 * 	Click Save on the editor screen to finish configuring the flow
 * 	Close the window for “Reservation - On Deactivate Update Timeslot Reservation Count” to return to the Shopping Distance solution screen
 * 	Edit the “Daily - Create Timeslots for 14 Days from Today” flow and verify the connections are setup for Common Data Services (Current Environment).
-* 	Click Continue on the Connection Screen
+* 	Update connections as needed
 * 	Click Save on the editor screen to finish configuring the flow
 * 	Click the window for “Daily - Create Timeslots for 14 Days from Today” to return to the Shopping Distance solution screen
 * 	Edit the “Reservation - On Create Update Timeslot Reservation Count” flow and verify the connections are setup for Common Data Services (Current Environment).
-* 	Click Continue on the Connection Screen
+* 	Update connections as needed
 * 	Click Save on the editor screen to finish configuring the flow
 * 	Close the window for “Reservation - On Create Update Timeslot Reservation Count” to return to the Shopping Distance solution screen
 * 	Edit the “One Time - Create Timeslots for Initial 14 Days” flow and verify the connections are setup for Common Data Services (Current Environment).
-* 	Click Continue on the Connection Screen
+* 	Update connections as needed
 * 	Click Save on the editor screen to finish configuring the flow
 * 	Close the window for “One Time - Create Timeslots for Initial 14 Days” to return to the Shopping Distance solution screen
 

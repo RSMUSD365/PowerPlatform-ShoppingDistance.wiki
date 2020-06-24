@@ -32,24 +32,27 @@
 ***
 
 ## Load Data into the System
-* Any sample data taken from GitHub download as **Zip file**
+* Sample data will be provided. Please take the data from GitHub download as **Zip file**
 ![Zip Download](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Shopping%20Distance%20ZIP.png)
 ### 1. Load sample data or setup your own master data
 * 	The sample release will include (Timeslot Template Github.xls, Timeslot Template Details Github.xls, and Time Zone Github.xls)
-### 2. Configure the Timeslot Templates to fit your needs
+### 2. Log into the Model Driven App, to upload sample data.
+* 	From the solution, select the ellipsis to 'Play' the application.
+![Model Driven Play](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Model%20Driven%20App%20Login.png)
+### 3. Configure the Timeslot Templates to fit your needs
 * 	Select Timeslot Template from the site map on the left
 * 	Select New
 ![Timeslot Template Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Load%20Data%20into%20System%20with%20New.png)
 * 	Enter in General information of the Timeslot Template
 * 	Save and Close
-### 3. Configure the Timeslot Template Details to fit your needs
+### 4. Configure the Timeslot Template Details to fit your needs
 * 	Select Timeslot Template Details from the site map on the left 
 * 	Select the Dropdown associated with Export to Excel and select Static Worksheet
 * 	Enter Timeslot Template Details into the excel sheet and modify as needed
 * 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
 * 	Confirm mappings, and select Continue.
 * 	![Timeslot Template Details Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Timeslot%20Template%20Details%20Load%20Data.png)
-### 4. Configure the Time Zones
+### 5. Configure the Time Zones
 * 	Select Time Zone from the site map on the left 
 * 	Select the Dropdown associated with Export to Excel and select Static Worksheet
 [Time Zones](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Time%20Zone%20Github.csv)
@@ -58,7 +61,7 @@
 * 	Confirm mappings, and select Continue.
 * 	Import [Time Zones](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Time%20Zone%20Github.xlsx) excel file 
 * 	Do not modify these records
-### 5. Configure the Stores to fit your needs
+### 6. Configure the Stores to fit your needs
 * 	Select Store from the site map on the left
 * 	Select New
 ![Store Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Stores%20Load%20data%20New.png)

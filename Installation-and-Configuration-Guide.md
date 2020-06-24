@@ -44,6 +44,7 @@
 ### 3. Configure the Timeslot Templates to fit your needs
 * 	Select Timeslot Template from the site map on the left
 * 	Import the sample data by selecting the Dropdown on Import from Excel and select Import from CSV. 
+![Timeslot Template csv](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/timeslot%20template%20csv.png)
 * 	[Timeslot Template Sample Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Timeslot%20Template%20Github.csv)
 * 	Confirm mappings, and select Continue.
 * 	If you will be adding additional custom Timeslots that do not require bulk creation - Select New

@@ -33,6 +33,7 @@
 
 ## Load Data into the System
 * Sample data will be provided. Please use the data from here when importing into your solution **Zip file**
+* Links in the following steps will take you to the raw data, please use the files downloaded in the **Zip file** to import.
 ![Zip Download](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Shopping%20Distance%20ZIP.png)
 ### 1. Load sample data or setup your own master data
 * 	The sample release will include (Timeslot Template Github.csv, Timeslot Template Details Github.csv, and Time Zone Github.csv)

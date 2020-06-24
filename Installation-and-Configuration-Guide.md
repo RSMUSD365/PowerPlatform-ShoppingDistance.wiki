@@ -59,7 +59,7 @@
 * 	Enter Time Zones into the excel sheet
 * 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
 * 	Confirm mappings, and select Continue.
-* 	Import [Time Zones](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Time%20Zone%20Github.xlsx) excel file 
+* 	Import [Time Zone file](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Time%20Zone%20Github.csv)
 * 	Do not modify these records
 ### 6. Configure the Stores to fit your needs
 * 	Select Store from the site map on the left

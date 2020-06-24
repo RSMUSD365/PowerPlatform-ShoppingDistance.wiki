@@ -36,7 +36,7 @@
 ![Zip Download](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Shopping%20Distance%20ZIP.png)
 ### 1. Load sample data or setup your own master data
 * 	The sample release will include (Timeslot Template Github.xls, Timeslot Template Details Github.xls, and Time Zone Github.xls)
-### 2. Log into the Model Driven App, to upload sample data.
+### 2. Open the Model Driven App, to upload sample data.
 * 	From the solution, select the ellipsis to 'Play' the application.
 ![Model Driven Play](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Model%20Driven%20App%20Login.png)
 ### 3. Configure the Timeslot Templates to fit your needs

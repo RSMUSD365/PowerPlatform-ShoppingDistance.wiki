@@ -8,7 +8,7 @@
 
 # Installation and Configuration Instructions
 
-### 1. Download the latest Shopping Distance release package from GitHub [here](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/PortalRetailDistance_1_0_0_8.zip).
+### 1. Download the latest Shopping Distance release package from GitHub [here](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/PortalRetailDistance_1_0_0_12_managed.zip)
 ### 2. Install the solution into your environment.
 ### 3. Configure connections for flow.
 * 	Edit the “Reservation - On Create Update Name and send QR Code Email” 

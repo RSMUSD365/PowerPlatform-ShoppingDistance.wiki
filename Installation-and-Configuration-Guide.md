@@ -1,11 +1,8 @@
-## Required Licences
+## Required Technologies/Licenses
 
 * Microsoft Power Apps 
 * Microsoft Power BI 
 * Power Automate
-
-## Required Software
-
 * XRM Toolbox
 * Encodian “Create QR Code” power automate connector
 

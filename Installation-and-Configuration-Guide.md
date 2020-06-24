@@ -93,7 +93,7 @@ https://docs.microsoft.com/en-us/powerapps/maker/canvas-apps/share-app
 
 ### 5. Turn on flow: Reservation - On Deactivate Update Timeslot Reservation Count
 
-### 6. Run the flow: Daily - Create Timeslots for 14 Days from Today
+### 6. Turn on flow: Daily - Create Timeslots for 14 Days from Today
 
 
 ***

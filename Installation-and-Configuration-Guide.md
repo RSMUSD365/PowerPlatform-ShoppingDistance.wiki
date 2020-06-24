@@ -41,15 +41,18 @@
 ![Model Driven Play](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Model%20Driven%20App%20Login.png)
 ### 3. Configure the Timeslot Templates to fit your needs
 * 	Select Timeslot Template from the site map on the left
-* 	Select New
+* 	Import the sample data by selecting the Dropdown on Import from Excel and select Import from CSV. 
+* 	[Timeslot Template Sample Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Timeslot%20Template%20Github.csv)
+* 	Confirm mappings, and select Continue.
+* 	If you will be adding additional custom Timeslots that do not require bulk creation - Select New
 ![Timeslot Template Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Load%20Data%20into%20System%20with%20New.png)
 * 	Enter in General information of the Timeslot Template
 * 	Save and Close
 ### 4. Configure the Timeslot Template Details to fit your needs
 * 	Select Timeslot Template Details from the site map on the left 
-* 	Select the Dropdown associated with Export to Excel and select Static Worksheet
+* 	If you will be adding custom data - Select the Dropdown associated with Export to Excel and select Static Worksheet
 * 	Enter Timeslot Template Details into the excel sheet and modify as needed
-* 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
+* 	If you will be using the sample data - Import the sample data by selecting the Dropdown on Import from Excel and select Import from CSV. 
 * 	Confirm mappings, and select Continue.
 * 	![Timeslot Template Details Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Timeslot%20Template%20Details%20Load%20Data.png)
 ### 5. Configure the Time Zones

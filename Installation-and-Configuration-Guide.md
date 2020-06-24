@@ -54,8 +54,6 @@
 * 	![Timeslot Template Details Data](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/Timeslot%20Template%20Details%20Load%20Data.png)
 ### 5. Configure the Time Zones
 * 	Select Time Zone from the site map on the left 
-* 	Select the Dropdown associated with Export to Excel and select Static Worksheet
-* 	Enter Time Zones into the excel sheet
 * 	Import the data by selecting the Dropdown on Import from Excel and select Import from CSV. 
 * 	Confirm mappings, and select Continue.
 * 	Import [Time Zone file](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/Time%20Zone%20Github.csv)

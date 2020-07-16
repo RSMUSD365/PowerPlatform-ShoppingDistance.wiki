@@ -193,7 +193,7 @@ https://docs.microsoft.com/en-us/powerapps/maker/portals/configure/configure-por
 * 	Search for Portal Records Mover and Install
 ### 5. Portal Records Import
 * 	Get  respective .xml file from GitHub 
-* 	If you are using a customer portal, use ShoppingDistancePortal (1).xml. If you are using a starter portal, use ShoppingDistance_StarterPortal.xml.
+* 	If you are using a custom portal, use ShoppingDistancePortal (1).xml. If you are using a starter portal, use ShoppingDistance_StarterPortal.xml.
 * 	In portal records mover tool, select “Import Records” button from ribbon
 * 	Browse the file, and select Import 
 * 	Leave Web File cleaning as “Yes” then click OK          

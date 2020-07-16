@@ -174,8 +174,8 @@ _Validation: the user account that was granted access will see the report within
 * 	There are two portal types you can create: Custom or Starter
 * 	Custom Portal: From existing environments make.powerapps.com home screen, under make your own app, select template “portal from blank”. Update all necessary fields
 ![Provison](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/provision%20portal.png)!
-* 	Wait for portal to finish provisioning, this can take some time
 * 	Starter Portal: In the process of creating an environment, provision a "Starter Portal"
+* 	Wait for portal to finish provisioning, this can take some time
 ### 2. Deactivate existing records
 * 	Open Portal Management App
 https://docs.microsoft.com/en-us/powerapps/maker/portals/configure/configure-portal 

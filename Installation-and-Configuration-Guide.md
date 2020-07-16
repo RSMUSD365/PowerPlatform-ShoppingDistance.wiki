@@ -171,9 +171,11 @@ _Validation: the user account that was granted access will see the report within
 
 # Solution Transfer
 ### 1. Provision the portal
-* 	From existing environments make.powerapps.com home screen, under make your own app, select template “portal from blank”. Update all necessary fields
+* 	There are two portal types you can create: Custom or Starter
+* 	Custom Portal: From existing environments make.powerapps.com home screen, under make your own app, select template “portal from blank”. Update all necessary fields
 ![Provison](https://github.com/RSMUSD365/PowerPlatform-ShoppingDistance/blob/master/docs/images/provision%20portal.png)!
 * 	Wait for portal to finish provisioning, this can take some time
+* 	Starter Portal: In the process of creating an environment, provision a "Starter Portal"
 ### 2. Deactivate existing records
 * 	Open Portal Management App
 https://docs.microsoft.com/en-us/powerapps/maker/portals/configure/configure-portal 
@@ -190,7 +192,8 @@ https://docs.microsoft.com/en-us/powerapps/maker/portals/configure/configure-por
 * 	If not found, Navigate to Configuration button select Tool Library 
 * 	Search for Portal Records Mover and Install
 ### 5. Portal Records Import
-* 	Get .xml file from GitHub 
+* 	Get  respective .xml file from GitHub 
+* 	If you are using a customer portal, use ShoppingDistancePortal (1).xml. If you are using a starter portal, use ShoppingDistance_StarterPortal.xml.
 * 	In portal records mover tool, select “Import Records” button from ribbon
 * 	Browse the file, and select Import 
 * 	Leave Web File cleaning as “Yes” then click OK          
